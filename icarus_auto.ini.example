@@ -1,0 +1,71 @@
+# icarus_auto.ini.example — Icarus Automation Companion Configuration
+#
+# Copy this file to icarus_auto.ini and adjust paths for your installation.
+# All paths may use forward slashes or backslashes on Windows.
+#
+# ─────────────────────────────────────────────────────────────────────────────
+# [merger]       — settings for mod_merger.py / icarus_auto.py merge
+# [updater]      — settings for update_checker.py / icarus_auto.py check-update
+# [downloader]   — settings for mod_downloader.py / icarus_auto.py list-mods & download
+# [nexus]        — settings for nexus_downloader.py / icarus_auto.py nexus
+# ─────────────────────────────────────────────────────────────────────────────
+
+[merger]
+
+# Full path to UnrealPak.exe (bundled with IMM, or extracted from UnrealPak.zip)
+unrealpak_path = C:\IMM\UnrealPak.exe
+
+# Folder where IMM is installed (LastMergedMods.txt lives here)
+imm_folder = C:\IMM
+
+# Game Mods folder — where IMM_Merged_Mod_P.pak will be placed
+# Default Steam install path:
+mods_output_folder = C:\Program Files (x86)\Steam\steamapps\common\Icarus\Icarus\Content\Paks\Mods
+
+# Root of the Icarus game install
+icarus_install_path = C:\Program Files (x86)\Steam\steamapps\common\Icarus
+
+# Set to true to wrap UnrealPak calls via "cmd /c" (Alternative Unpack Method)
+# Useful on some Windows configurations where UnrealPak requires a cmd context.
+use_alternative_unpack = false
+
+
+[updater]
+
+# Same settings as [merger] — both modules share these paths.
+# You may point these at the same values as above.
+
+unrealpak_path = C:\IMM\UnrealPak.exe
+imm_folder = C:\IMM
+icarus_install_path = C:\Program Files (x86)\Steam\steamapps\common\Icarus
+
+# Folder where extracted game JSON data files will be stored.
+# This is the local "data folder" that mod tools use as a reference.
+data_folder = C:\IMM\data
+
+use_alternative_unpack = false
+
+
+[downloader]
+
+# URL of the mod / tool database JSON.
+# Default: toolinfo.json from the Jimk72/Icarus_Software GitHub repository
+# (lists the official IMM releases and tool downloads).
+#
+# If the community publishes a dedicated mods database at a different URL,
+# update this value — no code changes needed.
+mod_db_url = https://github.com/Jimk72/Icarus_Software/raw/main/toolinfo.json
+
+
+[nexus]
+
+# Your NexusMods personal API key.
+# Generate one (free) at https://www.nexusmods.com/users/myaccount?tab=api
+# Leave blank here and pass --api-key on the CLI when needed.
+api_key =
+
+# Path to the JSON file where NexusMods file metadata and links are cached.
+cache_file = nexus_links.json
+
+# Default destination folder for files downloaded from NexusMods.
+dest_dir = downloads

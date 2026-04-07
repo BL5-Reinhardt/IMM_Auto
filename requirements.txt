@@ -1,0 +1,18 @@
+# requirements.txt — Icarus Automation Companion
+#
+# The core automation layer uses only Python standard-library modules:
+#   urllib, json, zipfile, gzip, subprocess, configparser, pathlib, argparse
+#
+# No third-party packages are required for basic operation.
+#
+# Optional / recommended extras:
+#   packaging  — robust semver / PEP-440 version comparison for update checks
+#                (install if mod versions use non-lexicographic ordering)
+#   requests   — drop-in replacement for urllib with better error messages
+#                and proxy/TLS handling (not used by default)
+#   tqdm       — progress bars for large downloads
+
+# Uncomment the lines below to install optional extras:
+# packaging>=23.0
+# requests>=2.31.0
+# tqdm>=4.66.0
