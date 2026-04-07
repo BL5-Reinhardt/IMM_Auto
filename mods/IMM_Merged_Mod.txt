@@ -1,0 +1,8 @@
+Includes the following mods:
+Better Pay Rate
+Building Height and Strength
+FGAG_Mod_V224
+laanp-PetesBeaconTeleport
+laanp-PetesResourceKiller
+laanp-PetesMiningKit
+Zay - All Stacks [50k]
